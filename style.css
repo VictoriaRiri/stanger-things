@@ -1,0 +1,28 @@
+body {
+    background-color: #000;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: sans-serif; /* You can replace this with 'ITC Benguiat' if you host the font file */
+}
+
+.container {
+    text-align: center;
+    color: #db202c;
+    text-transform: uppercase;
+}
+
+.letter {
+    font-size: 8rem;
+    font-weight: 900;
+    display: inline-block;
+    /* This creates the glowing neon effect */
+    text-shadow: 0 0 10px #db202c, 0 0 20px #db202c, 0 0 40px #e60000;
+    letter-spacing: -10px;
+}
+
+.things {
+    margin-top: -30px;
+}
